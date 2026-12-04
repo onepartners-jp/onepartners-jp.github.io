@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://onepart.jp/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-04</lastmod>
   </url>
   <url>
     <loc>https://onepart.jp/privacy.html</loc>
@@ -11,5 +11,21 @@
   <url>
     <loc>https://onepart.jp/contact.html</loc>
     <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://onepart.jp/column/</loc>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>https://onepart.jp/column/shiryo-seikyu-tsuikyaku.html</loc>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>https://onepart.jp/column/kengakukai-cancel.html</loc>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>https://onepart.jp/column/ob-shokai.html</loc>
+    <lastmod>2026-12-04</lastmod>
   </url>
 </urlset>
