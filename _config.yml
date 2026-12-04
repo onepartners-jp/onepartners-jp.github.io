@@ -1,0 +1,20 @@
+# One Partners HP（GitHub Pages / Jekyll）
+# コラムは _posts/ に「YYYY-MM-DD-英数字のスラッグ.md」を追加すると自動で公開されます。書き方は AGENTS.md を参照。
+title: One Partners
+url: https://onepart.jp
+lang: ja
+timezone: Asia/Tokyo
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+permalink: /column/:title.html
+exclude:
+  - AGENTS.md
+  - README.md
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: column
