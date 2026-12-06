@@ -6,6 +6,7 @@ lead: "せっかく見学会やモデルハウスの予約が入っても、直�
 sources:
   - title: "LINEヤフー for Business「メッセージ配信を自動化できる「ステップ配信」機能を紹介」"
     url: "https://www.lycbiz.com/jp/column/line-official-account/technique/step-message/"
+author: "OnePartners 末廣"
 ---
 
 ## キャンセルや不参加が起きる主な理由
