@@ -8,6 +8,7 @@ sources:
     url: "https://www.lycorp.co.jp/ja/news/release/020058/"
   - title: "LINEヤフー for Business「メッセージ配信を自動化できる「ステップ配信」機能を紹介」"
     url: "https://www.lycbiz.com/jp/column/line-official-account/technique/step-message/"
+author: "OnePartners 末廣"
 ---
 
 ## 資料請求の後に連絡が途切れる3つの理由
