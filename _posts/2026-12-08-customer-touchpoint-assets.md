@@ -4,6 +4,7 @@ short: "顧客接点の経営価値"
 description: "地域工務店が長年築いてきたお客様との関係を経営資源として解説。顧客情報と顧客接点の違い、会社としてお客様とつながる価値、公式LINEを活用した顧客接点への投資判断について紹介します。"
 lead: "地域工務店が長年の事業活動を通じて築いてきたものは、施工実績や売上だけではありません。その過程で出会ったお客様との関係も、他社が簡単には獲得できない経営資源です。本記事では、顧客情報を持つことと顧客接点を持つことの違いから、お客様との関係が持つ経営上の価値についてお伝えします。"
 author: "OnePartners代表 宮崎"
+updated: "2026-12-08"
 ---
 
 ## 地域工務店が築いてきた顧客接点の価値
@@ -39,6 +40,47 @@ author: "OnePartners代表 宮崎"
 こうした顧客情報を保有することには、事業活動や顧客対応を支えるうえで価値があります。
 
 一方で、顧客情報を持っていることと、お客様との継続的なコミュニケーションの機会を持っていることは、同じではありません。
+
+<figure id="customer-touchpoint-diagram" style="margin: 1.5em 0 2em; padding: 0;">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 335" role="img" aria-labelledby="ct-title ct-desc" style="display:block;width:100%;max-width:720px;height:auto;margin:0 auto;font-family:'Hiragino Kaku Gothic ProN','Noto Sans JP',sans-serif;">
+<title id="ct-title">顧客情報と顧客接点の違い</title>
+<desc id="ct-desc">顧客情報はこれまでの関係を理解するための資源、顧客接点はこれからも関係を築くための資源。どちらも地域工務店の大切な経営資源です。</desc>
+<rect width="360" height="335" rx="5" fill="#fafaf8"/>
+<text x="180" y="27" font-size="9" letter-spacing="2" text-anchor="middle" fill="#a47753">OnePartners COLUMN</text>
+<text x="180" y="53" font-size="16" font-weight="bold" text-anchor="middle" fill="#333">顧客情報と顧客接点の違い</text>
+<rect x="12" y="73" width="161" height="199" rx="5" fill="#fff" stroke="#d3d0ca"/>
+<rect x="187" y="73" width="161" height="199" rx="5" fill="#fff" stroke="#e67e32"/>
+<text x="92" y="97" font-size="15" font-weight="bold" text-anchor="middle" fill="#444">顧客情報</text>
+<text x="268" y="97" font-size="15" font-weight="bold" text-anchor="middle" fill="#b5672e">顧客接点</text>
+<g stroke="#777" fill="none" stroke-width="1.6">
+<rect x="68" y="114" width="48" height="34" rx="3"/>
+<circle cx="80" cy="125" r="4"/>
+<path d="M73 138 Q80 128 87 138 M92 123 H109 M92 130 H109 M92 137 H104"/>
+<rect x="63" y="151" width="58" height="9" rx="2"/>
+<path d="M90 155 H95"/>
+</g>
+<g stroke="#e67e32" fill="none" stroke-width="1.6">
+<circle cx="222" cy="127" r="7"/>
+<path d="M209 151 V146 Q222 134 235 146 V151 Z"/>
+<path d="M301 122 L319 135 H283 Z M287 138 V153 H315 V138 M296 153 V143 H306 V153"/>
+<path d="M239 133 H278 M273 129 L278 133 L273 137 M278 143 H239 M244 139 L239 143 L244 147"/>
+</g>
+<text x="92" y="177" font-size="10" text-anchor="middle" fill="#666">連絡先・商談履歴・施工履歴</text>
+<text x="268" y="177" font-size="10" text-anchor="middle" fill="#666">会社とお客様のつながり</text>
+<line x1="24" y1="190" x2="161" y2="190" stroke="#dedbd5"/>
+<line x1="199" y1="190" x2="336" y2="190" stroke="#edd4c0"/>
+<text x="92" y="214" font-size="13" font-weight="bold" text-anchor="middle" fill="#444">これまでの関係を</text>
+<text x="92" y="233" font-size="13" font-weight="bold" text-anchor="middle" fill="#444">理解するための資源</text>
+<text x="268" y="214" font-size="13" font-weight="bold" text-anchor="middle" fill="#b5672e">これからも関係を</text>
+<text x="268" y="233" font-size="13" font-weight="bold" text-anchor="middle" fill="#b5672e">築くための資源</text>
+<text x="92" y="254" font-size="10" text-anchor="middle" fill="#777">顧客対応・経営管理</text>
+<text x="268" y="254" font-size="10" text-anchor="middle" fill="#777">継続的なコミュニケーション</text>
+<path d="M92 272 V284 H268 V272 M180 284 V293" fill="none" stroke="#aaa"/>
+<rect x="12" y="294" width="336" height="29" rx="3" fill="#f4e5d8"/>
+<text x="180" y="313" font-size="12" font-weight="bold" text-anchor="middle" fill="#8b552e">どちらも地域工務店の大切な経営資源</text>
+</svg>
+<figcaption style="text-align:center;font-size:0.85em;color:#666;margin-top:0.65em;">顧客情報と顧客接点が持つ、それぞれの経営上の価値</figcaption>
+</figure>
 
 ### 顧客情報は、お客様を理解するための経営資源
 
